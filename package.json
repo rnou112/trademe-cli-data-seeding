@@ -1,0 +1,27 @@
+{
+  "name": "mission-5-phase-1-rnou112",
+  "version": "1.0.0",
+  "description": "Replace me with an introduction to the project.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MR-2026-FT-Q2-L5ADV/mission-5-phase-1-rnou112.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MR-2026-FT-Q2-L5ADV/mission-5-phase-1-rnou112/issues"
+  },
+  "homepage": "https://github.com/MR-2026-FT-Q2-L5ADV/mission-5-phase-1-rnou112#readme",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.2"
+  }
+}
