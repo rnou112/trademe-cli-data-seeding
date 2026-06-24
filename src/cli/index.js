@@ -13,11 +13,5 @@ program
     .description('Remove all items from database')
     .action(remove)
 
-/*
-program
-    .command('remove-single') 
-    .description('Add items data to database')
-    .action(seed)
-*/
-
 program.parse()
+

@@ -8,8 +8,7 @@
         { 
         "title":"Foldable Learning Desk Portable Table", 
         "description": "Description of Foldable Learning Desk Portable Table", 
-        "start_price": 3,
-        "reserve_price":""
+        "start_price": 3
     } , 
     { 
         "title":"Canon 5D mkII full video production kit", 
@@ -27,6 +26,6 @@
         "title":"2022 Yamaha R6 RACE", 
         "description": "Description of 2022 Yamaha R6 RACE", 
         "start_price": 16000,
-        "reserve_price":""
+        "reserve_price":200000
     }  
 ]
