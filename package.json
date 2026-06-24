@@ -2,8 +2,10 @@
   "name": "mission-5-phase-1-rnou112",
   "version": "1.0.0",
   "description": "Replace me with an introduction to the project.",
-  "main": "index.js",
+  "main": "src/index.js",
+  "type": "module",
   "scripts": {
+    "start":"node src/index/api/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -13,6 +15,9 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "bin": {
+    "auction": "./src/cli/index.js"
+  },
   "bugs": {
     "url": "https://github.com/MR-2026-FT-Q2-L5ADV/mission-5-phase-1-rnou112/issues"
   },
