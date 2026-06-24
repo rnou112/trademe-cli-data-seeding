@@ -1,19 +1,21 @@
 import Ajv from "ajv";
 import chalk from 'chalk';
-import {itemsArraySchema} from '../data/jsonSchema.js'
+import {itemsArraySchema} from '../../models/item.js'
+import { bulkInsertItems } from "../../dao/bulkInsertItems.js";
 
 export async function seed () {
     try {
+        // Get and validate data
         const data= await import('../data/items.json', { with: { type: "json" }})
-        if(!dataValid(data.default)) return;
+        const items=data.default;
+        if(!dataValid(items)) return;
 
-        // Insert data to database  - TBD
-
-        //display message to after successful insertion
-        console.log(
-            chalk.green.bold('Items have been added successfully!')
-        )
-
+        // Insert data to database
+        if(await bulkInsertItems(items)){         
+            console.log(
+                chalk.green.bold('Items have been added successfully!')
+            )
+        } 
     } 
     catch (err) {
         console.error(chalk.red.bold("Data Seed failed:"), err.message);

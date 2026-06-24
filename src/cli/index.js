@@ -1,6 +1,9 @@
 #! /usr/bin/env node
+import dotenv from 'dotenv';
+dotenv.config();
 import { program } from 'commander';
-import {seed,remove} from './commands/index.js'
+import {seed} from './commands/seed.js'
+import {remove} from './commands/remove.js'
 
 program
     .command('seed-data') 
@@ -14,4 +17,3 @@ program
     .action(remove)
 
 program.parse()
-
