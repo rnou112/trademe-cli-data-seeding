@@ -1,0 +1,32 @@
+[
+    { 
+        "title":"3D Printing Pen Kit NZ", 
+        "description": "Description of 3D Printing Pen Kit NZ", 
+        "start_price": 10, 
+        "reserve_price": 10
+    },
+        { 
+        "title":"Foldable Learning Desk Portable Table", 
+        "description": "Description of Foldable Learning Desk Portable Table", 
+        "start_price": 3,
+        "reserve_price":""
+    } , 
+    { 
+        "title":"Canon 5D mkII full video production kit", 
+        "description": "Description of Canon 5D mkII full video production kit", 
+        "start_price": 100, 
+        "reserve_price": 200
+    } ,
+    { 
+        "title":"14\" Portable Monitor USB-C HDMI FHD 1080P Laptop", 
+        "description": "Description of 14\" Portable Monitor USB-C HDMI FHD 1080P Laptop", 
+        "start_price": 60, 
+        "reserve_price": 60
+    } ,
+    { 
+        "title":"2022 Yamaha R6 RACE", 
+        "description": "Description of 2022 Yamaha R6 RACE", 
+        "start_price": 16000,
+        "reserve_price":""
+    }  
+]
