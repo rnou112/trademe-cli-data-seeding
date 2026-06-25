@@ -57,5 +57,7 @@ export const itemSchema = new mongoose.Schema({
   }
 });
 
+// Create a compound text index
+itemSchema.index({ title: "text", description: "text" });
 
 export const Item = mongoose.model("Item", itemSchema);

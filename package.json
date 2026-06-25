@@ -2,10 +2,10 @@
   "name": "mission-5-phase-1-rnou112",
   "version": "1.0.0",
   "description": "Replace me with an introduction to the project.",
-  "main": "src/index.js",
+  "main": "src/api/index.js",
   "type": "module",
   "scripts": {
-    "start": "node src/index/api/index.js",
+    "start": "node src/api/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -28,6 +28,7 @@
     "commander": "^15.0.0",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "find-config": "^1.0.0",
     "mongoose": "^9.7.2"
   }
 }

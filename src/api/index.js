@@ -1,15 +1,16 @@
 import dotenv from 'dotenv';
 dotenv.config();
 import express from "express";
-import {searchController}  from './controller.js';
+import {validateInput, searchItems}  from './controller.js';
 
 const app = express();
 app.use(express.json()); 
 
 
-app.get('/api/search', async (req, res) => {
+app.get('/api/search', validateInput,async (req, res) => {
     try {
-        const data  = searchController() 
+        const { keyword } = req.query;
+        const data  = await searchItems(keyword) 
         return res.json(data); 
     }
     catch (err) {
