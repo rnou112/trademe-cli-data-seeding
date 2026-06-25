@@ -1,7 +1,7 @@
 #! /usr/bin/env node
+
 import dotenv from 'dotenv';
 import findConfig from 'find-config';
-
 const envPath = findConfig('.env'); 
 dotenv.config({ path: envPath});
 
@@ -13,7 +13,6 @@ program
     .command('seed-data') 
     .description('Add items to database, from a data file')
     .action(seed)
-
     
 program
     .command('remove-data') 

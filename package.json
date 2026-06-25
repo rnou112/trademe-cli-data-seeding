@@ -2,7 +2,7 @@
   "name": "mission-5-phase-1-rnou112",
   "version": "1.0.0",
   "description": "Replace me with an introduction to the project.",
-  "main": "src/api/index.js",
+  "main": "src/cli/index.js",
   "type": "module",
   "scripts": {
     "start": "node src/api/index.js",

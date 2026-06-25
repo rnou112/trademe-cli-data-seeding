@@ -13,7 +13,7 @@ async function connect () {
   const uri = process.env.MONGO_URI;
   const db=process.env.MONGO_DATABASE || 'auction-db'
 
-  validateUri(`${uri}/${db}`);
+  validateUri(uri);
 
   // If connection already exists, return it
   if (clientInstance) {
@@ -22,7 +22,7 @@ async function connect () {
 
   // Otherwise create connection only once
   clientInstance = mongoose
-    .connect(uri, {
+    .connect(`${uri}/${db}`, {
       maxPoolSize: 10,       
       serverSelectionTimeoutMS: 10000, 
     })

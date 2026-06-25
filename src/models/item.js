@@ -29,6 +29,7 @@ export const itemsArraySchema = {
   items: itemJsonSchema
 };
 
+// TBD : Write code to convert json schema to mongoose schema
 /*
 const mongooseItemDefinition = createMongooseSchema (itemJsonSchema);
 export const itemSchema = new mongoose.Schema(mongooseItemDefinition);
